@@ -1,0 +1,25 @@
+{
+  "control_chat": "文件传输助手",
+  "control_aliases": [],
+  "poll_interval_sec": 20,
+  "paused": true,
+  "only_when_idle_minutes": 0,
+  "quiet_hours": {
+    "start": "",
+    "end": ""
+  },
+  "dry_run": true,
+  "global": {
+    "max_replies_per_hour": 20,
+    "enabled": false
+  },
+  "chats": {},
+  "ai": {
+    "enabled": false,
+    "api_base": "https://api.deepseek.com",
+    "api_key_env": "WECHAT_AGENT_API_KEY",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "system_prompt": "仅草拟简短回复，不提供个人信息。"
+  }
+}
